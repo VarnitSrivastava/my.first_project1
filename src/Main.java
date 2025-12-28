@@ -81,6 +81,7 @@ public class Main {
         System.out.println("Student enrolled successfully.");
     }
 
+    //this method is use for print the fields
     static void viewEnrollments() {
         System.out.println("\n--- Enrollments ---");
         for (Enrollment e : enrollments) {
